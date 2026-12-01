@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-import routes.api as api
+import backend.routes.api as api
 import uvicorn
 
 app =  FastAPI()
