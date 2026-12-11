@@ -1,7 +1,7 @@
-from backend.config import supabase
+from config import supabase
 from fastapi import requests, APIRouter
 from datetime import datetime, timezone
-from backend.infrastructure.models.models import (
+from infrastructure.models.models import (
     newItem,
     updatePurchase,
     deleteCategory,
