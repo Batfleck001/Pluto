@@ -1,7 +1,6 @@
 
 import { useState } from "react"
-import "./index.css"
-import GetAll from "./assets/Api"
+import GetAll from "./axios/Api"
 
 
 

@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
-import Inventory from "./cards/inventory";
-
+import Inventory from "../assets/cards/inventory";
 
 const GetAll = () =>{
 

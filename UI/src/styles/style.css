@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist+Pixel&display=swap');
+
+:root{
+    --color-1 : #131B2B;
+    --color-2 : #2F4A63;
+    --color-3 : #5B91A3;
+    --color-4 : #CFEAE0;
+}
+
+
+body {
+    background-color: var(--color-2);
+    font-family: "Geist Pixel", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.inventory-card {
+    background-color: var(--color-3);
+    border: 1px solid #000000;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    height: 200px;
+    overflow-y: auto;
+}
+
+
+.inventory-card::-webkit-scrollbar{
+    width: 8px;
+}
+.inventory-card::-webkit-scrollbar-track{
+    background-color: var(--color-1);
+    border-radius: 0px 5px 5px 0px;
+}
+.inventory-card::-webkit-scrollbar-thumb{
+    background-color: var(--color-2);
+    border-radius: 30px;
+}
+.inventory-card::-webkit-scrollbar-thumb:hover{
+    background-color: var(--color-4);
+}
+
+
+.title-3 {
+    background-color: #131B2B;
+    color: #CFEAE0;
+    text-align: center;
+}
+
+.green-circle{
+    display: inline-block;
+    height: 10px;
+    width: 10px;
+    background-color: rgb(90, 241, 59);
+    margin-left: 8px;
+    border-radius: 50%;
+}
+
+
+.red-circle{
+    display: inline-block;
+    height: 10px;
+    width: 10px;
+    background-color: rgb(251, 65, 48);
+    margin-left: 8px;
+    border-radius: 50%;
+}
+
+.item-line{
+    list-style-type: none;
+    padding: 0%;
+}
+
+.item-line li{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
